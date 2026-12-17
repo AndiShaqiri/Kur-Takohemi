@@ -6,7 +6,8 @@ Zgjedhja `1` thërret `Takimi::regjistro()`. Funksioni përdor `std::getline` p�
 
 - ID-ja duhet të jetë një shifër nga `1` deri në `4`. Shprehja `id[0] - '1'` e kthen atë në indeks nga 0 deri në 3.
 - Vota duhet të ketë katër shifra. Secila duhet të jetë `0` ose `1`. Vota `0000` tregon se anëtari është i zënë në të katër oraret.
-- Vetëm pas këtyre kontrolleve kryhet `votat[anetari] = vota`. Nëse ka gabim, funksioni kthehet te menyja dhe vota e vjetër ruhet.
+- Vetëm pas këtyre kontrolleve kryhet `votat[anetari] = vota`. Një ID ose votë e pavlefshme e lë votën e mëparshme të pandryshuar dhe programi e shfaq përsëri menynë.
+- Nëse hyrja ndërpritet para leximit të ID-së ose të votës, `regjistro()` kthehet te `main()` pa ndryshuar votën. Kontrolli i `std::cin` e ndal ciklin para se të shfaqet sërish menyja.
 
 ## Prova e ndryshimit të votës
 
