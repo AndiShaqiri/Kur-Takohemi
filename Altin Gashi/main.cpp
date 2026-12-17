@@ -1,7 +1,9 @@
 #include "../Shared/takimi.h"
 
+#include <filesystem>
 #include <fstream>
 #include <iostream>
+#include <system_error>
 
 #ifdef _WIN32
 #define WIN32_LEAN_AND_MEAN
@@ -22,19 +24,42 @@ void shfaqMenune() {
 }
 
 void eksporto(const Takimi& takimi) {
-    std::ofstream skedar("takimi.txt");
-    if (!skedar) {
-        std::cout << "Gabim gjatë hapjes së skedarit takimi.txt.\n";
+    const std::filesystem::path dosja = "takimi.tmp";
+    const std::filesystem::path raporti = dosja / "raport.txt";
+    std::error_code gabim;
+
+    // Përdorim vetëm dosjen që krijuam vetë, pranë raportit përfundimtar.
+    if (!std::filesystem::create_directory(dosja, gabim)) {
+        std::cout << "Gabim gjatë krijimit të dosjes së përkohshme takimi.tmp.\n";
         return;
     }
 
-    takimi.shfaq(takimi.numero(), skedar);
-    // Mbyllja shkruan edhe të dhënat që mund të jenë ende në pritje.
-    skedar.close();
+    std::ofstream skedar(raporti);
     if (!skedar) {
-        std::cout << "Gabim gjatë shkrimit në takimi.txt.\n";
+        std::cout << "Gabim gjatë hapjes së skedarit të përkohshëm.\n";
     } else {
-        std::cout << "Raporti u ruajt në takimi.txt.\n";
+        takimi.shfaq(takimi.numero(), skedar);
+        skedar.close();
+        if (skedar) {
+            // Zëvendësimi bëhet në një hap, pa fshirë më parë raportin e vjetër.
+            std::filesystem::rename(raporti, "takimi.txt", gabim);
+        }
+
+        if (!skedar || gabim) {
+            if (!skedar) {
+                std::cout << "Gabim gjatë shkrimit të raportit.\n";
+            } else {
+                std::cout << "Gabim gjatë zëvendësimit të takimi.txt.\n";
+            }
+            std::filesystem::remove(raporti, gabim);
+        } else {
+            std::cout << "Raporti u ruajt në takimi.txt.\n";
+        }
+    }
+
+    std::filesystem::remove(dosja, gabim);
+    if (gabim) {
+        std::cout << "Kujdes, dosja e përkohshme takimi.tmp nuk u hoq.\n";
     }
 }
 
