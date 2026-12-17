@@ -4,7 +4,7 @@ Katër studentë votojnë për katër orare. Programi në C++17 numëron sa veta
 
 **Universiteti i Prishtinës** · Fakulteti i Inxhinierisë Elektrike dhe Kompjuterike (FIEK)
 
-**Grupi 40** · Vegla softuerike bazike (*Basic Software Tools*) · Prof. Besmir Sejdiu
+**Grupi 40** · Veglat bazë softuerike · Prof. Besmir Sejdiu
 
 ## Ekipi dhe përgjegjësitë
 
@@ -20,17 +20,35 @@ Katër studentë votojnë për katër orare. Programi në C++17 numëron sa veta
 ## Nisja në Visual Studio 2022
 
 1. Në Visual Studio Installer zgjidh **Desktop development with C++** me mjetet **MSVC v143** dhe një **Windows 10 SDK** ose **Windows 11 SDK**.
-2. Klono degën e projektit nga terminali me Git.
+2. Klono projektin nga terminali me Git.
 
 ```sh
-git clone --branch codex/grupi40-kur-takohemi https://github.com/CodeKING-Tini/Kur-Takohemi.git
+git clone https://github.com/CodeKING-Tini/Kur-Takohemi.git
 cd Kur-Takohemi
 ```
 
-3. Në Visual Studio zgjidh **File → Open → Project/Solution** dhe hap [Kur-Takohemi.sln](Kur-Takohemi.sln). Zgjero projektin në **Solution Explorer** për të parë dosjen e secilit anëtar.
-4. Zgjidh **Debug** dhe **x64**. Shtyp **Ctrl+F5** për të kompiluar dhe nisur programin. Nëse të kërkohet konfirmim për kompilimin, zgjidh **Yes**.
+3. Derisa [PR #1](https://github.com/CodeKING-Tini/Kur-Takohemi/pull/1) të integrohet në `main`, ekzekuto `git switch codex/grupi40-kur-takohemi` për të marrë kodin e plotë. Pas integrimit qëndro në `main` dhe kalo drejtpërdrejt te hapi 4.
+4. Në Visual Studio zgjidh **File → Open → Project/Solution** dhe hap [Kur-Takohemi.sln](Kur-Takohemi.sln). Zgjero projektin në **Solution Explorer** për të parë dosjen e secilit anëtar.
+5. Zgjidh **Debug** dhe **x64**. Shtyp **Ctrl+F5** për të kompiluar dhe nisur programin. Nëse të kërkohet konfirmim për kompilimin, zgjidh **Yes**.
 
 Të katër skedarët `.cpp` kompilohen së bashku. Vetëm [main.cpp](Altin%20Gashi/main.cpp) përmban funksionin `main()`. Projekti përdor UTF-8 dhe nuk kërkon biblioteka të jashtme.
+
+## Si të kontribuosh
+
+Ndajini detyrat në grup që secili anëtar të punojë paralelisht në degën e vet dhe të publikojë ndryshimet me llogarinë e vet. Shembulli më poshtë tregon si të shtosh një provë për rastin kur anëtari shtyp **Enter** pa shkruar votën.
+
+1. **Përditëso degën bazë.** Përdor `codex/grupi40-kur-takohemi` sa kohë që PR #1 është e hapur dhe `main` pas integrimit. Në degën bazë ekzekuto `git pull --ff-only`, pastaj krijo degën tënde me `git switch -c test/vota-bosh`.
+2. **Bëj dhe testo ndryshimin.** Në `tests/gabime.txt`, pas votës `0011`, shto tre rreshta me zgjedhjen `1`, ID-në `1` dhe një rresht bosh për votën. Kompilo programin dhe ekzekuto pesë provat e seksionit **Testimi**. Kontrollo që programi ta refuzojë hyrjen bosh dhe ta ruajë votën `0011`. Kur ndryshon logjikën e programit, përditëso edhe dokumentacionin, diagramin individual dhe faqen përkatëse në `docs/Grupi40.drawio`.
+3. **Publiko ndryshimin në degën tënde.** Kontrollo `git diff` dhe përfshi në çdo commit vetëm skedarët që lidhen me atë ndryshim.
+
+   ```sh
+   git add tests/gabime.txt
+   git commit -m "Shto provën për refuzimin e votës bosh"
+   git push -u origin test/vota-bosh
+   ```
+
+4. **Hap një Pull Request në GitHub** nga dega jote drejt degës bazë të hapit 1. Shpjego ndryshimin dhe rezultatet e provave. Kërkoji një anëtari tjetër ta rishikojë kodin dhe diskutoni vërejtjet në PR.
+5. **Mbaje degën të përditësuar.** Përdor rregullisht `git pull --ff-only` në degën tënde dhe `git push` pas korrigjimeve të testuara. Mos dërgo ndryshime drejtpërdrejt në `main`. Bashkimi i degëve bëhet vetëm pas rishikimit dhe miratimit të grupit.
 
 ## Si votohet
 
@@ -44,7 +62,7 @@ Zgjidh `1`, shkruaj ID-në e anëtarit dhe pastaj votën. Shtyp **Enter** pas ç
 
 - **1 · Regjistro ose ndrysho votën.** Përdor përsëri të njëjtën ID për të ndryshuar votën. Një hyrje e gabuar e lë votën e mëparshme të pandryshuar. Vota `0000` numërohet si votë e dorëzuar.
 - **2 · Shfaq rezultatet.** Derisa të votojnë të gjithë, shfaqet vetëm ecuria. Më pas programi numëron shifrat `1` për secilin orar dhe gjen maksimumin.
-- **3 · Eksporto rezultatet në skedar.** Shkruan të njëjtin raport si zgjedhja `2` në `takimi.txt` në dosjen e punës. Në Visual Studio kjo është dosja e projektit. Çdo eksport zëvendëson raportin e mëparshëm.
+- **3 · Eksporto rezultatet në skedar.** Ruan të njëjtin raport si zgjedhja `2` në `takimi.txt` në dosjen e punës. Në Visual Studio kjo është dosja e projektit. Programi e shkruan raportin e ri në një skedar brenda një nëndosjeje të përkohshme. Vetëm pasi verifikon shkrimin dhe mbylljen e skedarit, zëvendëson `takimi.txt`. Nëse eksporti dështon, programi njofton për gabimin dhe raporti i mëparshëm mbetet i paprekur.
 - **0 · Dil nga programi.** Votat ruhen në kujtesë vetëm gjatë seancës. Nisja e radhës fillon pa vota.
 
 Me **4/4** të gjithë janë të lirë. Me **3/4** raportohet emri i anëtarit që mungon. Me **1/4** ose **2/4** raportohet disponueshmëri e pjesshme pa emra. Nëse të katër oraret kanë **0/4**, programi njofton se nuk ka orar të përshtatshëm.
