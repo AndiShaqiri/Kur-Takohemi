@@ -22,3 +22,10 @@ Oraret më të përshtatshme
 Në të njëjtën seancë, shkruaj `1`, `4`, `1110` dhe `2`, secilën vlerë në rresht më vete. Tani fiton vetëm e hëna në orën 16:00 me 4/4.
 
 Për prova të tjera përdor [ndryshimin e votës](../tests/demo.txt), [rastin me 2/4](../tests/dy.txt) dhe [rastin me zero pikë](../tests/zero.txt).
+
+## Nga katër fitues në një
+
+Te [dy.txt](../tests/dy.txt), katër oraret fitojnë me nga `1/4`.
+Kur ID-ja 2 ndryshon votën nga `0010` në `0110`, fiton vetëm e hëna
+në 16:00 me `2/4`. Të dy raportet tregojnë disponueshmëri të pjesshme
+pa emra. Në `takimi.txt` ruhet vetëm raporti i dytë.

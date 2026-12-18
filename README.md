@@ -157,7 +157,7 @@ Pas kompilimit me g++ në Linux ose macOS përdor `./Kur-Takohemi < tests/demo.t
 | [gabime.txt](tests/gabime.txt) | `0, 0, 1, 1` | Zgjedhjet, ID-të dhe votat e gabuara refuzohen. Ecuria mbetet 1/4 për dy lexime. Vota `0011` ruhet. |
 | [zero.txt](tests/zero.txt) | `0, 0, 0, 0` | Katër vota `0000` japin katër votues dhe asnjë orar të përshtatshëm. |
 | [barazim.txt](tests/barazim.txt) | `3, 2, 2, 3` | Dy raportet janë të njëjta. Alea mungon në të dy oraret fituese. |
-| [dy.txt](tests/dy.txt) | `1, 2, 1, 1` | E hëna në 16:00 ka 2/4. Nuk shfaqet emër në raport. |
+| [dy.txt](tests/dy.txt) | `1, 1, 1, 1` → `1, 2, 1, 1` | Nga 4 fitues në 1. Pa emra. |
 
 Për të kontrolluar eksportin, krahaso `takimi.txt` me raportin e fundit në ekran, nga rreshti `Votuan` deri te fundi i rezultatit. Menyja dhe mesazhi i konfirmimit nuk janë pjesë e skedarit.
 
