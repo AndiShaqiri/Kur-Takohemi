@@ -1,6 +1,6 @@
 # Altin Gashi · Menyja dhe eksporti
 
-[Programi kryesor](main.cpp) · [Klasa dhe struktura](../Shared/takimi.h) · [Diagrami](01_Altin.drawio) · [Udhëzimet e projektit](../README.md)
+[Programi kryesor](main.cpp) · [Klasa dhe struktura](takimi.h) · [Udhëzimet e projektit](README.md)
 
 `main()` krijon një objekt `Takimi` para ciklit të menysë. Kështu, emrat, oraret dhe votat mbeten në të njëjtin objekt gjatë gjithë përdorimit të programit. Struktura `Rezultat` përmban numrin e votuesve, pikët e secilit orar dhe indeksin e anëtarit të fundit që mungon për secilin orar.
 
@@ -20,8 +20,6 @@ Vetëm pasi kontrollon shkrimin dhe mbylljen, programi përdor `std::filesystem:
 Votuan 1/4 anëtarë.
 Rezultatet do të shfaqen kur të kenë votuar të gjithë.
 ```
-
-[Prova me katër votues](../tests/demo.txt) përfshin dy eksporte. Në skedar mbetet raporti pas ndryshimit të votës së Aleas.
 
 ## Si provohet një eksport i dështuar
 
