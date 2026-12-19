@@ -1,4 +1,4 @@
-#include "../Shared/takimi.h"
+#include "takimi.h"
 
 void Takimi::shfaq(const Rezultat& r, std::ostream& dalje) const {
     dalje << "Votuan " << r.votues << '/' << NUMRI_ANETAREVE << " anëtarë.\n";
