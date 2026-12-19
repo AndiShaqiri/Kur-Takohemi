@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false" pages="1">
+  <diagram id="malak-votuesit" name="03 – Malak Mourad">
+    <mxGraphModel dx="1000" dy="1414" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1414" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="accent" value="" style="rounded=0;strokeColor=none;fillColor=#75315D;" vertex="1" parent="1">
+          <mxGeometry x="47" y="30" width="5" height="63" as="geometry"/>
+        </mxCell>
+        <mxCell id="head" value="KUR TAKOHEMI?   /   GRUPI 40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#75315D;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="68" y="26" width="494" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" value="Numërimi i votave" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=38;fontStyle=1;fontColor=#202743;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="67" y="51" width="572" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="author" value="Malak Mourad" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#202743;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="620" y="28" width="331" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="function" value="numerimi.cpp  /  Takimi::numero() const" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=right;verticalAlign=middle;spacing=0;fontFamily=Courier New;fontSize=16;fontStyle=0;fontColor=#4D5670;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="515" y="61" width="436" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="rule" value="" style="rounded=0;strokeColor=none;fillColor=#DEDCEA;" vertex="1" parent="1">
+          <mxGeometry x="47" y="112" width="906" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="start" value="&lt;div style=&quot;font-size:20px;line-height:1.2;&quot;&gt;&lt;b&gt;Fillimi&lt;/b&gt;&lt;/div&gt;" style="rounded=1;arcSize=100;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#252745;fillColor=#252745;strokeWidth=2;fontFamily=Arial;fontColor=#FFFFFF;fontSize=20;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="389.0" y="137.0" width="178" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="init" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Inicializo rezultatin&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#404F7C;line-height:1.3;padding-top:4px;&quot;&gt;Rezultat r{};  anetari = 0&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#6875A3;fillColor=#F1F3FC;strokeWidth=2;fontFamily=Arial;fontColor=#202743;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="216.0" width="312" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="members" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Ka ende anëtarë?&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#644719;line-height:1.3;padding-top:4px;&quot;&gt;anetari &amp;lt; 4&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#BF772A;fillColor=#FFF2DF;strokeWidth=2;fontFamily=Arial;fontColor=#593A13;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="318.0" y="324.0" width="320" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="return" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Kthe rezultatin&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#522F65;line-height:1.3;padding-top:4px;&quot;&gt;return r;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=18;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#8A5F9D;fillColor=#F3EDF8;strokeWidth=2;fontFamily=Arial;fontColor=#502C6B;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="707.0" y="352.0" width="222" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="end" value="&lt;div style=&quot;font-size:20px;line-height:1.2;&quot;&gt;&lt;b&gt;Fundi&lt;/b&gt;&lt;/div&gt;" style="rounded=1;arcSize=100;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#252745;fillColor=#252745;strokeWidth=2;fontFamily=Arial;fontColor=#FFFFFF;fontSize=20;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="735.0" y="473.0" width="166" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="empty" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Vota është bosh?&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:14px;color:#644719;line-height:1.3;padding-top:4px;&quot;&gt;votat[anetari].empty()&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#BF772A;fillColor=#FFF2DF;strokeWidth=2;fontFamily=Arial;fontColor=#593A13;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="318.0" y="495.0" width="320" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="advance-person" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Anëtari tjetër&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#6F3A67;line-height:1.3;padding-top:4px;&quot;&gt;++anetari&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#95648C;fillColor=#F7F0F7;strokeWidth=2;fontFamily=Arial;fontColor=#612952;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="45.0" y="522.0" width="218" height="72" as="geometry"/>
+        </mxCell>
+        <mxCell id="count" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Numëro votuesin&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#404F7C;line-height:1.3;padding-top:4px;&quot;&gt;++r.votues;  orari = 0&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#6875A3;fillColor=#F1F3FC;strokeWidth=2;fontFamily=Arial;fontColor=#202743;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="322.0" y="664.0" width="312" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="times" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Ka ende orare?&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#644719;line-height:1.3;padding-top:4px;&quot;&gt;orari &amp;lt; 4&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#BF772A;fillColor=#FFF2DF;strokeWidth=2;fontFamily=Arial;fontColor=#593A13;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="318.0" y="776.0" width="320" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="available" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Shifra është 1?&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:14px;color:#644719;line-height:1.3;padding-top:4px;&quot;&gt;votat[anetari][orari]&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#BF772A;fillColor=#FFF2DF;strokeWidth=2;fontFamily=Arial;fontColor=#593A13;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="318.0" y="944.0" width="320" height="126" as="geometry"/>
+        </mxCell>
+        <mxCell id="score" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Shto një pikë&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#404F7C;line-height:1.3;padding-top:4px;&quot;&gt;++r.pike[orari]&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#6875A3;fillColor=#F1F3FC;strokeWidth=2;fontFamily=Arial;fontColor=#202743;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="65.0" y="1088.0" width="318" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="absent" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Ruaj indeksin e anëtarit&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#404F7C;line-height:1.3;padding-top:4px;&quot;&gt;r.mungon[orari] = anetari&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#6875A3;fillColor=#F1F3FC;strokeWidth=2;fontFamily=Arial;fontColor=#202743;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="557.0" y="1088.0" width="350" height="74" as="geometry"/>
+        </mxCell>
+        <mxCell id="join" value="" style="ellipse;strokeColor=none;fillColor=#495676;" vertex="1" parent="1">
+          <mxGeometry x="474.0" y="1184.0" width="8" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="advance-time" value="&lt;div style=&quot;font-size:19px;line-height:1.2;&quot;&gt;&lt;b&gt;Orari tjetër&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-family:Courier New;font-size:16px;color:#6F3A67;line-height:1.3;padding-top:4px;&quot;&gt;++orari&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=#95648C;fillColor=#F7F0F7;strokeWidth=2;fontFamily=Arial;fontColor=#612952;fontSize=19;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="357.0" y="1219.0" width="242" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow-start-init" value="" edge="1" source="start" target="init" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow-init-members" value="" edge="1" source="init" target="members" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow-members-return" value="Jo" edge="1" source="members" target="return" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.04054;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-16" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-return-end" value="" edge="1" source="return" target="end" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow-members-empty" value="Po" edge="1" source="members" target="empty" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="22" y="-1" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-empty-advance-person" value="Po" edge="1" source="empty" target="advance-person" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-16" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-advance-person-members" value="" edge="1" source="advance-person" target="members" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="154" y="387"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-empty-count" value="Jo" edge="1" source="empty" target="count" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="22" y="-1" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-count-times" value="" edge="1" source="count" target="times" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow-times-advance-person" value="Jo" edge="1" source="times" target="advance-person" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="154" y="839"/>
+            </Array>
+            <mxPoint x="98" y="26" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-times-available" value="Po" edge="1" source="times" target="available" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="22" y="-1" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-available-score" value="Po" edge="1" source="available" target="score" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="224" y="1007"/>
+            </Array>
+            <mxPoint x="40" y="-16" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-available-absent" value="Jo" edge="1" source="available" target="absent" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732" y="1007"/>
+            </Array>
+            <mxPoint x="-40" y="-16" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-score-join" value="" edge="1" source="score" target="join" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=none;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="224" y="1188"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-absent-join" value="" edge="1" source="absent" target="join" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=none;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732" y="1188"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-join-advance-time" value="" edge="1" source="join" target="advance-time" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="arrow-advance-time-times" value="" edge="1" source="advance-time" target="times" parent="1" style="edgeStyle=none;noEdgeStyle=1;rounded=0;html=0;startArrow=none;endArrow=block;endFill=1;endSize=7;strokeWidth=2.2;strokeColor=#495676;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Arial;fontColor=#75315D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="947" y="1253"/>
+              <mxPoint x="947" y="839"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="exampleline" value="" style="rounded=0;strokeColor=none;fillColor=#C8B1C4;" vertex="1" parent="1">
+          <mxGeometry x="687" y="595" width="3" height="139" as="geometry"/>
+        </mxCell>
+        <mxCell id="case1" value="Pa përgjigje" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#75315D;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="706" y="590" width="254" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="why1" value="Vota bosh anashkalohet." style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#4D5670;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="706" y="618" width="255" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="case2" value="Vota 0000" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#75315D;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="706" y="657" width="255" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="why2" value="Numërohet një votues." style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#4D5670;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="706" y="685" width="255" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="why3" value="Asnjë orar nuk merr pikë." style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontStyle=0;fontColor=#4D5670;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="706" y="711" width="258" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="bottom" value="" style="rounded=0;strokeColor=none;fillColor=#DEDCEA;" vertex="1" parent="1">
+          <mxGeometry x="47" y="1323" width="906" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="SHEMBULL" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#75315D;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="47" y="1346" width="158" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="example" value="Me votën 1010, orari i parë dhe i treti marrin nga një pikë." style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=nowrap;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#202743;rotatable=0;" vertex="1" parent="1">
+          <mxGeometry x="182" y="1342" width="770" height="35" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
